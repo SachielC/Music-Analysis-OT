@@ -1,0 +1,5 @@
+Dependent Var,Recession Coef,Recession SE,Recession p-value,Trend Coef,Trend p-value,R-squared
+Happiness,-1.960,(2.103),0.3513,-0.304,0.0707,0.0330
+Energy,-2.425,(1.618),0.1342,0.717,0.0000,0.0769
+Danceability,-2.189,(1.221),0.0733,0.624,0.0000,0.1351
+Bpm,-0.597,(2.041),0.7700,-0.143,0.3815,0.0017

@@ -1,0 +1,11 @@
+Feature 1,Feature 2,Correlation
+year,stock_index,0.904
+loudness_d_b,energy,0.667
+year,loudness_d_b,0.504
+explicit_flag,stock_index,0.496
+explicit_flag,year,0.49
+stock_index,loudness_d_b,0.472
+happiness,energy,0.45
+danceability,happiness,0.429
+length_sec,intro_length_sec,0.378
+year,is_minor,0.341

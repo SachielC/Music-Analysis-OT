@@ -1,0 +1,5 @@
+Dependent Var,Unemp YoY Coef,Unemp p-val,Sent Coef,Sent p-val,R-squared
+Happiness,0.664,0.5005,-0.079,0.3329,0.0259
+Energy,-0.067,0.9278,-0.063,0.3037,0.0420
+Danceability,-0.018,0.9737,-0.000,0.9956,0.0807
+Bpm,-0.410,0.6604,-0.129,0.0956,0.0075

@@ -1,0 +1,127 @@
+Summary: 
+Our project is to examine the overall trend of popular music, and how various aspects such as tempo, mood, length, genre, key, have changed over time, from 1958 - present, as well as other indicative factors. The goal of this project is to see how the data has changed, not just over a large scale, but at specific potential inflection points in order to better understand what the data may say about culture in the United States. Additionally, if we find clear inflection points, we aim to examine these to see if there are clear indicators for why these points might be significant. If we see changes, where they happen could have interesting things to say about what datafication, streaming, and economic factors may have done to augment the public zeitgeist. Our hypothesis is that we will see some changes during economic downturn and periods of uncertainty, as well as large inflections beginning around 2010, at the origin of the streaming era of music consumption. If this hypothesis is to be found false, we would like to examine why public perception has shifted into thinking music has changed drastically because of streaming, datafication, and economic downturn.
+Our project will draw from a number of different popularity metrics as well as data consisting of hot 100 song data. We will chart the notable trends that can be collected from songs, such as length, tempo, key, etc… in order to perform an EDA and spot any trends. After examining these trends we will decide how to proceed based on our findings. Our final presentation will either discuss the existing major shifts as a timeline and seek to propose theories for why they have taken place, and intertwine that with the potential effects of categorizing data on popular music this way, or seek to explain why there has been a conscious discussion of shifts in music despite a lack of evidence from our end. 
+RQs:
+ RQ1: How have general trends regarding popular music changed over time, and do we see any sharp shifts in any notable factors regarding the music? We will examine this by looking at billboard hot 100 data as well as various popularity metrics from different music streaming / sharing platforms, like spotify and Itunes. In addition, we may seek to fit certain trends to other data if we notice one feature maps to an unrelated one(e.g. song length to SNP500 data). 
+RQ2: If we find evidence of sharp changes in what music is popular, is it possible to explain these with external factors? Do these shifts line up with our preconceived notions for where music may have changed? This can be researched by looking at inflection points, and seeing if they map to notable external stimuli. If yes, we can look for outside data to corroborate our findings, and if not, simply note the connection and speculate as to possible rationales for the shift. If the music does not have any documented sharp changes, we will seek to look at existing information regarding why people think these changes took place. 
+Timeline:
+10/11: Consolidation of sources and determination of exact scope for the project data wise
+11/5: Lit review
+11/10: Data Cleaning and EDA
+11/25: Finalization of data analysis and trend analysis
+12/01: Storybuilding/presentation formatting. 
+12/09: Deliverables / Writeup of findings
+Recession Pop: Project Proposal
+Description
+Analysis on whether music changes with economic downturns. Discussions around "recession pop" have become a popular idea online, especially on TikTok; the claim that pop music changes in tone when the economy struggles. 
+Research Question
+Phase 1: Are Billboard Hot 100 songs measurably different during economic downturns and periods of uncertainty, after accounting for the long-term trend toward sadder music?
+Phase 2: Did the COVID downturn and the 2022–23 inflation period produce the mood shift that the historical pattern would predict? What do these findings suggest about how AI-generated music and algorithmic curation could shape the emotional tone of popular music going forward? 
+Has the relationship between economic conditions and musical mood changed since streaming and Social Media? 
+Methods
+Taking datasets and running sentiment analysis 
+Tempo / key signatures
+Lyrical subjects analysis
+Looking at popularity of music 
+Styles of music / genre 
+Ticket sales for specific artists
+Running cross-domain analysis to see if trends exists across time during periods of economic downturn
+Relevance
+Music is a key indicator of culture, and is underresearched in data science due to its implicit subjectivity. We believe that by looking at how music trends change over time during times of economic downturn, we can seek to understand why people think music changes during these periods. Regardless of the result, we will find an interesting story that will provide deeper insight into our culture, especially in the face of hyper-personalization, much of which seems to be rather sinister. 
+For the Class, we want to look at how people interact with the world at large and seek to understand how we may or may not be able to understand cultural changes over time. Additionally, finding an existence or nonexistence of cultural unity in this domain across time would serve to inform how data analysis of people may be conducted in the future and spur new research into the impacts of recommendation systems in pop culture. Does the ever ephemeral “algorithm” really impact us so much? While we will not answer this, which is much too broad, we will get a piece of understanding under our belt. 
+Timeline:
+10/11: Consolidation of sources and determination of exact scope for the project data wise
+11/5: Lit review
+11/10: Data Cleaning and EDA
+11/25: Finalization of data analysis and trend analysis
+12/01: Storybuilding/presentation formatting. 
+12/09: Deliverables / Writeup of findings
+Deliverables:
+Database of relevant statistics over time for music releases
+Analysis / charts for what evidence we did/did not find for our hypothesis
+Presentation / story
+Writeup on our final determination for our hypothesis
+Codebase
+Potential Rubric:
+Informative Data Analysis: 5 Points
+Lit Review of Relevant Documentation: 5 Points
+Writeup: 5 pts
+Database Creation: 5 pts
+Presentation: 5 pts
+Potential Sources https://github.com/rfordatascience/tidytuesday/blob/main/data/2025/2025-08-26/readme.md
+ 
+https://www.kaggle.com/datasets/saurabhshahane/music-dataset-1950-to-2019/data
+https://www.kaggle.com/datasets/lukaszamora/history-of-rock-19502020
+https://www.kaggle.com/datasets/atharvasoundankar/global-music-streaming-trends-and-listener-insights
+https://www.kaggle.com/datasets/ludmin/billboard
+https://www.kaggle.com/datasets/joebeachcapital/top-10000-spotify-songs-1960-now/data 
+https://sites.gatech.edu/econjournal/2024/12/12/how-music-reflects-perception-of-the-economy/
+https://culturaleconomics.org/music-preferences-as-an-instrument-of-emotional-self-regulation-along-the-business-cycle/
+Recession Pop: Project Proposal New
+Description
+Analysis on whether music changes with economic downturns. Discussions around "recession pop" have become a popular idea online, especially on TikTok; the claim that pop music changes in tone when the economy struggles. 
+Relevance/Motivation
+"Recession pop" is the claim that hit songs become faster and more escapist when the economy struggles. The terms originated during the 2008 recession and resurfaced in 2024 on social media sites like Tiktok, when upbeat dance-pop surged even though the United States was not in an official recession at the time. 
+There has been some research conducted in this field already, however the research does not agree on what downturns do to popular music. De Lucio and Palomeque (2022) analyzed the lyrics of 28,747 Billboard Hot 100 songs from 1958 to 2019 and found that listeners favor more positive songs when unemployment claims rise. Contrarily Qiu and colleagues found that higher unemployment predicts angrier lyrics in top-10 songs in the United States and Germany from 1980 to 2017. 
+However, 2 major gaps exist in the current research: 
+Is it a true recession indicator or just a long-term trend masking itself as one? Research shows that charting songs have become steadily less positive since 1958. A simple comparison of recession years with other years will pick up that trend, so we test for a downturn effect after removing it (RQ1). 
+Most existing studies end in 2019 or earlier. They do not cover the 2020 COVID recession, the 2022–23 inflation period, or the years in which streaming and social media came to be the driving forces of what became popular. We test whether the historical pattern still holds in those conditions (RQ2 and RQ3).
+We believe music is a key indicator of culture, and is underresearched in data science due to its implicit subjectivity. We believe that by looking at how music trends change over time during times of economic downturn, we can seek to understand why people think music changes during these periods. Regardless of the result, we will find an interesting story that will provide deeper insight into our culture, especially in the face of hyper-personalization, much of which seems to be rather sinister. 
+In addition, since the data trails off after 2019, we do not feel that the datafication of recommendation systems is captured sufficiently in research. In broadening the timescale of research, we seek to illuminate the ways in which recommendation systems in general affect music consumption and the types of songs which chart across time. Should we see a large-scale shift as datafication affects music consumption, we will stumble onto an important social question as to if we should allow optimization to affect culture in this way, and if so, by how much. 
+Research Question
+RQ1 (historical pattern). After accounting for the long-term trend toward less positive music, did number-one songs differ in mood, tempo, lyrical content, or genre during U.S. economic downturns between 1958 and 2019?
+ Is it a lagging recession indicator? If so, by how much?
+RQ2 (Datafication Analysis). Does the way that data classification fit songs agree with our intuition, and if not, could this play into how music recommendation affects the music ecosystem by promoting certain styles which “game the system”?
+RQ3 (streaming era). Have recommendation systems and “the algorithm” measurably changed the way that people consume music on the macro scale? How do people feel about this, and does the data line up with the expectations of consensus?
+Methods
+Shared data:
+Our song data is the Billboard Hot 100 Number Ones Database. It covers every song that reached number one between August 4, 1958 and January 11, 2025. For each song it gives Spotify's tempo, energy, danceability, and happiness scores, the musical key, the full lyrics, a hand-assigned lyrical topic, the genre, and the number of weeks at number one.
+Our economic data comes from two public sources. We will take recession dates from the National Bureau of Economic Research. We will take the monthly unemployment rate, consumer price inflation, and the University of Michigan consumer sentiment index from the Federal Reserve's FRED database.
+RQ1:
+We will use the number-one songs from 1958 through 2019 to answer this question. We will measure each song's mood in four ways:
+Audio mood: use Spotify's happiness, energy, and danceability scores, the tempo in beats per minute, and whether the key is major or minor.
+Lyric sentiment: run a sentiment analysis on the lyrics column to score each song's lyrics as positive or negative.
+Lyrical subject. use the dataset's lyrical topic labels to compare the share of each topic in downturns and in other periods.
+Genre: use the genre labels to test whether dance and electronic songs make up a larger share of number ones during downturns, which is the most literal form of the recession pop claim.
+RQ2: 
+We will examine the dataset as well as our own methods, on top songs as well as selected songs which we feel may get misclassified based off of research in order to understand how datafication might skew or bias certain songs into being algorithmically favored. In addition, we will examine if the variance in trends after 2020 are enough to signify a sort of algorithmic push towards the optimization of consumption with the way the music is datafied, to see if there are lurking trends, and if these align with other research as well as public sentiment as to the effect of algorithms on music consumption. 
+RQ3:
+We will use the full 1958–2025 dataset and the RQ1 models to answer this question. We will add an indicator for the streaming era and interact it with each economic predictor. The interaction term tests whether the link between the economy and musical mood is weaker, stronger, or reversed in the streaming era. We can set the start of the streaming era from the dates when Billboard changed its chart rules to count streams. 
+Limitations
+Spotify's happiness score is an algorithmic estimate of mood, not a listener's report. We will discuss what it can and cannot capture as part of the project's human-contexts analysis, beyond our own intuition. 
+Timeline:
+10/11: Consolidation of sources and determination of exact scope for the project data wise
+10/18: Data Cleaning and EDA
+10/31: Lit review
+11/25: Finalization of data analysis and trend analysis
+12/01: Storybuilding/presentation formatting. 
+12/09: Deliverables / Writeup of findings
+Deliverables:
+Database of relevant statistics over time for music releases
+Analysis / charts for what evidence we did/did not find for our hypothesis
+Presentation / story
+Writeup on our final determination for our hypothesis
+Codebase
+Potential Rubric:
+Informative Data Analysis: 5 Points
+Lit Review of Relevant Documentation: 5 Points
+Writeup: 5 pts
+Database Creation: 5 pts
+Presentation: 5 pts
+Sources
+Song data (primary)
+Billboard Hot 100 Number Ones Database, compiled by Chris Dalla Riva and distributed through TidyTuesday.
+Song data (candidates for the broader Hot 100 check)
+Billboard
+Music Dataset: 1950 to 2019
+Top 10000 Spotify Songs, 1960–Now
+History of Rock, 1950–2020
+Global Music Streaming Trends and Listener Insights
+Economic data
+NBER U.S. business cycle expansions and contractions
+FRED series for the unemployment rate, the consumer price index, and consumer sentiment
+Related work
+De Lucio, J., and Palomeque, M. (2022). Music preferences as an instrument of emotional self-regulation along the business cycle. Journal of Cultural Economics. Authors' summary.
+Karthikeyan, A. (2024). How Music Reflects Perception of the Economy. Equilibrium, Georgia Tech.
+Qiu, L., and colleagues. Unemployment rate predicts anger in popular music lyrics: Evidence from top 10 songs in the United States and Germany from 1980 to 2017.
+Foramitti, M., Nater, U.M., Lamm, C. et al. Societal crises disrupt long-term increases in stress, negativity, and simplicity in US Billboard song lyrics from 1973 to 2023. Sci Rep 15, 41733 (2025). https://doi.org/10.1038/s41598-025-28327-5 

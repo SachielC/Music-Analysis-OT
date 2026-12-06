@@ -1,0 +1,11 @@
+Feature 1,Feature 2,Correlation
+energy,acousticness,-0.551
+acousticness,year,-0.418
+acousticness,danceability,-0.415
+acousticness,loudness_d_b,-0.397
+stock_index,fade_out,-0.388
+year,fade_out,-0.355
+is_minor,acousticness,-0.308
+acousticness,stock_index,-0.277
+explicit_flag,acousticness,-0.24
+acousticness,length_sec,-0.239
