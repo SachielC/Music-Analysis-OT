@@ -238,21 +238,23 @@ for s, e in rec_spans:
     ax2.axvspan(s, e, color='lightgray', alpha=0.55)
 
 # Panel A: Explicit Lyrics %
-ax1.plot(annual_master['year'], annual_master['explicit_flag'] * 100, color='#d62728', marker='o', linewidth=2.2, label='% Explicit Lyrics in #1 Hits')
-ax1.axvline(2012, color='black', linestyle=':', linewidth=1.5, label='Streaming Era Begins (2012)')
+annual_dates = pd.to_datetime(annual_master['year'].astype(str) + '-07-01')
+ax1.plot(annual_dates, annual_master['explicit_flag'] * 100, color='#d62728', marker='o', linewidth=2.2, label='% Explicit Lyrics in #1 Hits')
+ax1.axvline(pd.to_datetime('2012-03-01'), color='black', linestyle=':', linewidth=1.5, label='Streaming Era Begins (2012)')
 ax1.set_ylabel('% Explicit Content', fontsize=11, fontweight='bold')
 ax1.set_title('Figure 3: Cultural Evolution of Billboard #1 Lyrics — Explicitness and Lyrical Topic Shares\n(Shaded areas denote NBER Recessions)', fontsize=13, fontweight='bold', pad=12)
 ax1.legend(loc='upper left', frameon=True, framealpha=0.9)
-ax1.set_ylim(-2, 70)
+ax1.set_ylim(-2, 100)
 
 # Panel B: Lyrical Topics Share by Decade/Year
 topic_yr = master_df.groupby(['year', 'topic_cluster']).size().unstack(fill_value=0)
 topic_yr_pct = topic_yr.div(topic_yr.sum(axis=1), axis=0) * 100
 topic_roll = topic_yr_pct.rolling(5, min_periods=2).mean(numeric_only=True)
+topic_dates = pd.to_datetime(topic_roll.index.astype(str) + '-07-01')
 
 for col in ['Party & Escapism', 'Heartbreak & Pain', 'Romantic Love', 'Swagger & Wealth']:
     if col in topic_roll.columns:
-        ax2.plot(topic_roll.index, topic_roll[col], linewidth=2.2, label=f'Topic: {col}')
+        ax2.plot(topic_dates, topic_roll[col], linewidth=2.2, label=f'Topic: {col}')
 
 ax2.set_ylabel('Topic Share (% of #1 Hits)', fontsize=11, fontweight='bold')
 ax2.set_xlabel('Year', fontsize=12, fontweight='bold')
